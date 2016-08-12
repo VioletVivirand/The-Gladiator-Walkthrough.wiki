@@ -1,4 +1,4 @@
-![Logo](http://www.igs.com.tw/chinese/product/ettl/images/idx/l_idx04.gif)
+![Logo](http://imgur.com/VSwtFU5.jpg)
 
 ## 劇情模式路線攻略
 
